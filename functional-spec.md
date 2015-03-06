@@ -33,7 +33,7 @@ This spec does not discuss the underlying coding of the website, just the user i
 There won't be a user-accessible API.
 
 ## Bibliophilium Flow Chart
-![Flow Chart of Bibliophilium](https://www.dropbox.com/s/qc6w81ake0p0i9u/PageByPage.png)
+![](https://www.dropbox.com/s/qc6w81ake0p0i9u/PageByPage.png)
 
 
 ## Screen by Screen Specification
